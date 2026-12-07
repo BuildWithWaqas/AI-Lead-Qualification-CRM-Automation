@@ -36,23 +36,6 @@ The system contains 99 n8n nodes organized into seven functional modules coverin
 | Gmail | Email draft generation |
 | Slack | Notifications and alerts |
 
-## Architecture
-
-```mermaid
-flowchart TD
-    A[Lead Capture] --> B[Data Validation]
-    B --> C[AI Lead Qualification]
-    C --> D[AI Quality Evaluation]
-    D --> E[Lead Scoring and Routing]
-    E --> F[HubSpot CRM]
-    E --> G[Supabase Database]
-    F --> H[Gmail Drafts]
-    F --> I[Slack Notifications]
-    G --> J[SLA Monitoring]
-    G --> K[Sales Reporting]
-    L[Customer Replies] --> M[AI Reply Intelligence]
-    M --> F
-```
 
 ## Installation
 
@@ -107,7 +90,3 @@ Lead-Qualification-System-And-CRM-Automation/
 - Human approval for customer-facing emails.
 - Audit logging and controlled failure recovery.
 - Supabase Row-Level Security.
-
-## License
-
-Released under the MIT License.
